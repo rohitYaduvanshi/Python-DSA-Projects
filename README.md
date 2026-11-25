@@ -1,14 +1,13 @@
-# Python's Project 🐍
+# Python, DSA & Projects 🐍
 
-My complete Python learning journey in one place —  
-from fundamentals to real projects, all committed daily.
+My complete Python engineering hub — covering **Core Python**, **Data Structures & Algorithms**, and **Real-World Projects** in one place.
 
 ---
 
 ## 📂 Repository Structure
 
 ```
-Python-Projects/
+Python-DSA-Projects/
 │
 ├── 📁 Complete-Python-Bootcamp/     # Full Python course notes & practice
 │   ├── 1-Python Basics/
