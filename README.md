@@ -1,0 +1,133 @@
+# Python's Project 🐍
+
+My complete Python learning journey in one place —  
+from fundamentals to real projects, all committed daily.
+
+---
+
+## 📂 Repository Structure
+
+```
+Python-Projects/
+│
+├── 📁 Complete-Python-Bootcamp/     # Full Python course notes & practice
+│   ├── 1-Python Basics/
+│   ├── 2-Control Flow/
+│   ├── 3-Data Structures/
+│   ├── 4-Functions/
+│   ├── 5-Modules/
+│   ├── 6-File Handling/
+│   ├── 7-Exception Handling/
+│   ├── 8-Class_and_Obj/
+│   ├── 9-Advance Python Concepts/
+│   ├── 10-Data Analysis With Python/
+│   ├── 11-Working With Databases/
+│   ├── 12-Logging In Python/
+│   ├── 13-Flask/
+│   ├── 14-Streamlit/
+│   ├── 15-Memory Management/
+│   └── 16-Multithreading and Multiprocessing/
+│
+├── 📁 DSA/                          # Data Structures & Algorithms practice
+│   ├── 01-Recursion/
+│   ├── 02-Arrays/
+│   ├── 03-Strings/
+│   ├── 04-Linked-List/
+│   ├── 05-Stacks/
+│   ├── 06-Queues/
+│   ├── 07-Binary-Search/
+│   ├── 08-Sorting/
+│   ├── 09-Trees/
+│   ├── 10-Graphs/
+│   ├── 11-Dynamic-Programming/
+│   ├── 12-Greedy/
+│   ├── 13-Backtracking/
+│   ├── 14-Hashing/
+│   └── 15-Two-Pointers/
+│
+└── 📁 Projects/                     # Real Python projects built from scratch
+    ├── Higher-Lower-Game/
+    ├── Number_Guessing/
+    ├── Blackjack-Python-Game/
+    ├── CalcFun-Python/
+    ├── The_secret_Auction/
+    ├── Face-recognition-app-using-Streamlit/
+    ├── Sini-Virtual-Assistant/
+    ├── Employee-Management-System/
+    ├── Python_SHEET/
+    ├── Leetcode_Stats_Viewer/
+    └── AutoBill/
+```
+
+---
+
+## 🧠 DSA Progress
+
+| # | Topic | Status |
+|---|-------|--------|
+| 1 | Recursion | ✅ Done |
+| 2 | Arrays | 🔜 Coming |
+| 3 | Strings | 🔜 Coming |
+| 4 | Linked List | 🔜 Coming |
+| 5 | Stacks | 🔜 Coming |
+| 6 | Queues | 🔜 Coming |
+| 7 | Binary Search | 🔜 Coming |
+| 8 | Sorting | 🔜 Coming |
+| 9 | Trees | 🔜 Coming |
+| 10 | Graphs | 🔜 Coming |
+| 11 | Dynamic Programming | 🔜 Coming |
+| 12 | Greedy | 🔜 Coming |
+| 13 | Backtracking | 🔜 Coming |
+| 14 | Hashing | 🔜 Coming |
+| 15 | Two Pointers | 🔜 Coming |
+
+---
+
+## 🐍 Python Bootcamp Progress
+
+| # | Topic | Status |
+|---|-------|--------|
+| 1 | Python Basics | ✅ Done |
+| 2 | Control Flow | ✅ Done |
+| 3 | Data Structures | ✅ Done |
+| 4 | Functions | ✅ Done |
+| 5 | Modules | ✅ Done |
+| 6 | File Handling | ✅ Done |
+| 7 | Exception Handling | ✅ Done |
+| 8 | OOPs (Class & Objects) | ✅ Done |
+| 9 | Advance Python Concepts | ✅ Done |
+| 10 | Data Analysis (NumPy, Pandas) | ✅ Done |
+| 11 | Working With Databases | ✅ Done |
+| 12 | Logging In Python | ✅ Done |
+| 13 | Flask | ✅ Done |
+| 14 | Streamlit | ✅ Done |
+| 15 | Memory Management | ✅ Done |
+| 16 | Multithreading & Multiprocessing | ✅ Done |
+
+---
+
+## 🚀 Projects Built
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| Higher-Lower-Game | CLI guessing game | Python |
+| Number Guessing | CLI number game with difficulty | Python |
+| Blackjack | CLI card game with dealer AI | Python |
+| CalcFun | Interactive CLI calculator | Python |
+| Secret Auction | Anonymous bidding system | Python |
+| Face Recognition App | Real-time face detection | Streamlit + OpenCV |
+| Sini Virtual Assistant | Python voice assistant | Python |
+| Employee Management | Employee CRUD system | Python |
+| Python Sheet | Python cheatsheet & notes | Python |
+| Leetcode Stats Viewer | View Leetcode stats | Python |
+| AutoBill | Automated billing system | Python |
+
+---
+
+## 🎯 Goals
+- Solve DSA problems daily
+- Build real Python projects
+- One commit every day — consistent practice
+
+---
+*Learning in public — one commit at a time.*
