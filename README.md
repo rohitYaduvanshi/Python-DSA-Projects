@@ -1,6 +1,17 @@
 # Python, DSA & Projects 🐍
 
+![Status](https://img.shields.io/badge/Status-Actively%20Learning-brightgreen)
+![Focus](https://img.shields.io/badge/Focus-DSA%20%26%20Python-blue)
+
 My complete Python engineering hub — covering **Core Python**, **Data Structures & Algorithms**, and **Real-World Projects** in one place.
+
+---
+
+## 🔥 Currently Working On
+
+- **Topic:** `DSA / 01.1 Search and Sort Using Recursion` (Binary Search, Linear Search)
+- **Next Up:** `02-Arrays`
+- **Schedule:** Daily practice & commits
 
 ---
 
