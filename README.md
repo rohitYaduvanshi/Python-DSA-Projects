@@ -29,6 +29,7 @@ Python-DSA-Projects/
 │
 ├── 📁 DSA/                          # Data Structures & Algorithms practice
 │   ├── 01-Recursion/
+│   ├── 01.1 Search and Sort Using Recursion/
 │   ├── 02-Arrays/
 │   ├── 03-Strings/
 │   ├── 04-Linked-List/
