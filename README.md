@@ -9,7 +9,7 @@ My complete Python engineering hub — covering **Core Python**, **Data Structur
 
 ## 🔥 Currently Working On
 
-- **Topic:** `DSA / 01.1 Search and Sort Using Recursion` (Binary Search, Linear Search)
+- **Topic:** `DSA / 01.1 Search and Sort Using Recursion` (Binary Search, Linear Search, Merge Sort)
 - **Next Up:** `02-Arrays`
 - **Schedule:** Daily practice & commits
 
