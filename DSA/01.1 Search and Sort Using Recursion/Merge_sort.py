@@ -27,11 +27,14 @@ def merge(left, right):
             i += 1
         else:
             merged.append(right[j])
-            j += 1
+            j += 1 
     merged.extend(left[i:])
     merged.extend(right[j:])
     return merged
 
     
 arr = [5,2,7,6,2,2,1,9]
+arr = [30,4,7,50,10,2,8,9, 1, 0, 11, 121, 1300, 14, 150]
 print(mergeSort(arr))
+
+

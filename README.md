@@ -9,8 +9,8 @@ My complete Python engineering hub — covering **Core Python**, **Data Structur
 
 ## 🔥 Currently Working On
 
-- **Topic:** `DSA / 01.1 Search and Sort Using Recursion` (Binary Search, Linear Search, Merge Sort)
-- **Next Up:** `02-Arrays`
+- **Topic:** `DSA / Pattern-loop`, `Quick Sort` & `02-Arrays`
+- **Next Up:** `02-Arrays` & `03-Strings`
 - **Schedule:** Daily practice & commits
 
 ---
@@ -54,7 +54,8 @@ Python-DSA-Projects/
 │   ├── 12-Greedy/
 │   ├── 13-Backtracking/
 │   ├── 14-Hashing/
-│   └── 15-Two-Pointers/
+│   ├── 15-Two-Pointers/
+│   └── Pattern-loop/
 │
 └── 📁 Projects/                     # Real Python projects built from scratch
     ├── Higher-Lower-Game/
@@ -77,7 +78,8 @@ Python-DSA-Projects/
 | # | Topic | Status |
 |---|-------|--------|
 | 1 | Recursion | ✅ Done |
-| 2 | Arrays | 🔜 Coming |
+| 2 | Pattern Loop | ✅ Done |
+| 3 | Arrays | 🔄 In Progress |
 | 3 | Strings | 🔜 Coming |
 | 4 | Linked List | 🔜 Coming |
 | 5 | Stacks | 🔜 Coming |
