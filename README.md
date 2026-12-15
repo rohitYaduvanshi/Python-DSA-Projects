@@ -39,6 +39,7 @@ Python-DSA-Projects/
 │   └── 16-Multithreading and Multiprocessing/
 │
 ├── 📁 DSA/                          # Data Structures & Algorithms practice
+│   ├── Logic-Building/              # How to build logic for every DSA pattern
 │   ├── 01-Recursion/
 │   ├── 01.1 Search and Sort Using Recursion/
 │   ├── 02-Arrays/
