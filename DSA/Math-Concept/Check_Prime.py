@@ -26,3 +26,8 @@ def checkingPrime(n):
 
 n = 17
 print(checkingPrime(n))
+
+
+# Writing the pseudo code 
+# Class - Kodnest
+

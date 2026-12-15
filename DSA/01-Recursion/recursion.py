@@ -42,7 +42,7 @@ print(fibonacci(4))
 
 # Head Vs Tail Recursion
 
-def Factorial  (n, accumulator = 1):
+def Factorial(n, accumulator = 1):
     if (n==0):
         return accumulator
     accumulator *= n

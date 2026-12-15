@@ -9,8 +9,8 @@ My complete Python engineering hub — covering **Core Python**, **Data Structur
 
 ## 🔥 Currently Working On
 
-- **Topic:** `DSA / Math-Concept` (Digits, Reverse, Palindrome, Armstrong, Divisors, Prime)
-- **Next Up:** `Recursion on Strings` (`01-Recursion` & `03-Strings`)
+- **Topic:** `DSA / 03-Strings` (Palindrome, Remove Char, Subsequences, Permutations) & `Math-Concept` (`GCD_HCF`)
+- **Next Up:** `02-Arrays` & `04-Linked-List`
 - **Schedule:** Daily practice & commits
 
 ---
@@ -81,20 +81,20 @@ Python-DSA-Projects/
 | 1 | Recursion | ✅ Done |
 | 2 | Pattern Loop | ✅ Done |
 | 3 | Math Concept | ✅ Done |
-| 4 | Arrays | 🔄 In Progress |
-| 3 | Strings | 🔜 Coming |
-| 4 | Linked List | 🔜 Coming |
-| 5 | Stacks | 🔜 Coming |
-| 6 | Queues | 🔜 Coming |
-| 7 | Binary Search | 🔜 Coming |
-| 8 | Sorting | 🔜 Coming |
-| 9 | Trees | 🔜 Coming |
-| 10 | Graphs | 🔜 Coming |
-| 11 | Dynamic Programming | 🔜 Coming |
-| 12 | Greedy | 🔜 Coming |
-| 13 | Backtracking | 🔜 Coming |
-| 14 | Hashing | 🔜 Coming |
-| 15 | Two Pointers | 🔜 Coming |
+| 4 | Strings | ✅ Done |
+| 5 | Arrays | 🔄 In Progress |
+| 6 | Linked List | 🔜 Coming |
+| 7 | Stacks | 🔜 Coming |
+| 8 | Queues | 🔜 Coming |
+| 9 | Binary Search | 🔜 Coming |
+| 10 | Sorting | 🔜 Coming |
+| 11 | Trees | 🔜 Coming |
+| 12 | Graphs | 🔜 Coming |
+| 13 | Dynamic Programming | 🔜 Coming |
+| 14 | Greedy | 🔜 Coming |
+| 15 | Backtracking | 🔜 Coming |
+| 16 | Hashing | 🔜 Coming |
+| 17 | Two Pointers | 🔜 Coming |
 
 ---
 
