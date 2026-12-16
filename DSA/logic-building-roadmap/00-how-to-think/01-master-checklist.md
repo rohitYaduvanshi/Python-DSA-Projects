@@ -52,3 +52,8 @@ Har loop mein kuch na kuch badalna chahiye, warna infinite loop ban jayega:
 5. Update rule likho (next step)
 6. Stop condition check karo
 ```
+
+---
+
+## 🎯 Next Action (Abhi Practice Karo!)
+Sirf padhna kaafi nahi hai — ab [04-thinking-and-pseudocode-tasks.md](./04-thinking-and-pseudocode-tasks.md) kholo aur **8 Thinking + Pseudocode Tasks** khud solve karo!

@@ -22,7 +22,7 @@ Toh ye roadmap **specifically tumhare liye** hai. Isme hum **code ratna band** k
 
 | Order | Folder | Focus | Time |
 |---|---|---|---|
-| 0 | `00-how-to-think/` | Master checklist, paper dry run, blank hone par rescue plan | Week 1 (2–3 days) |
+| 0 | `00-how-to-think/` | Master checklist, paper dry run, blank rescue + **8 Thinking & Pseudocode Tasks** | Week 1 (2–3 days) |
 | 1 | `01-basics/` | Conditions, loops, counting, accumulation, digit extraction | Week 1–2 |
 | 2 | `02-patterns/` | Nested loops, rows vs columns, spaces & symmetry | Week 2–3 |
 | 3 | `03-arrays-and-strings/` | Traversal, two pointers, reverse, frequency, sorting basics | Week 3–6 |
