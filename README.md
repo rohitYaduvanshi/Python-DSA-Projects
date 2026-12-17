@@ -9,8 +9,8 @@ My complete Python engineering hub — covering **Core Python**, **Data Structur
 
 ## 🔥 Currently Working On
 
-- **Topic:** `DSA / 03-Strings` (Palindrome, Remove Char, Subsequences, Permutations) & `Math-Concept` (`GCD_HCF`)
-- **Next Up:** `02-Arrays` & `04-Linked-List`
+- **Topic:** `DSA / 03-Complexity_and_Interview` (Time/Space Complexity, Sorting Master, Brute-to-Optimal)
+- **Next Up:** `04-Arrays` & `06-Two-Pointers`
 - **Schedule:** Daily practice & commits
 
 ---
@@ -38,28 +38,28 @@ Python-DSA-Projects/
 │   ├── 15-Memory Management/
 │   └── 16-Multithreading and Multiprocessing/
 │
-├── 📁 DSA/                          # Data Structures & Algorithms practice
-│   ├── Complexity_and_Interview/    # Time/Space Complexity notebook & interview prep
-│   ├── logic-building-roadmap/      # Step-by-step DSA & backend logic roadmap
-│   ├── Logic-Building/              # How to build logic for every DSA pattern
-│   ├── 01-Recursion/
-│   ├── 01.1 Search and Sort Using Recursion/
-│   ├── 02-Arrays/
-│   ├── 03-Strings/
-│   ├── 04-Linked-List/
-│   ├── 05-Stacks/
-│   ├── 06-Queues/
-│   ├── 07-Binary-Search/
-│   ├── 08-Sorting/
-│   ├── 09-Trees/
-│   ├── 10-Graphs/
-│   ├── 11-Dynamic-Programming/
-│   ├── 12-Greedy/
-│   ├── 13-Backtracking/
-│   ├── 14-Hashing/
-│   ├── 15-Two-Pointers/
-│   ├── Math-Concept/
-│   └── Pattern-loop/
+├── 📁 DSA/                          # Data Structures & Algorithms (00 -> 18 Fresher Learning Order)
+│   ├── 00-logic-building-roadmap/   # Step-by-step DSA & backend logic roadmap
+│   ├── 00.1-Logic-Building/         # Quick pattern templates & cheat sheet
+│   ├── 01-Pattern-loop/             # Nested loops, rows & columns
+│   ├── 02-Math-Concept/             # Digits, primes, GCD, palindrome
+│   ├── 03-Complexity_and_Interview/ # Complexity, Sorting, Brute-to-Optimal notebooks
+│   ├── 04-Arrays/
+│   ├── 05-Strings/
+│   ├── 06-Two-Pointers/
+│   ├── 07-Hashing/
+│   ├── 08-Binary-Search/
+│   ├── 09-Sorting/
+│   ├── 10-Recursion/
+│   ├── 10.1-Search-and-Sort-Using-Recursion/
+│   ├── 11-Linked-List/
+│   ├── 12-Stacks/
+│   ├── 13-Queues/
+│   ├── 14-Trees/
+│   ├── 15-Graphs/
+│   ├── 16-Backtracking/
+│   ├── 17-Greedy/
+│   └── 18-Dynamic-Programming/
 │
 └── 📁 Projects/                     # Real Python projects built from scratch
     ├── Higher-Lower-Game/

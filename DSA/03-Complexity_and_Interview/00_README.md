@@ -12,7 +12,8 @@ Har file ek-ek karke order mein padhni hai — aur har level pe **70%+ score** l
 | 0 | `00_README.md` | Roadmap, padhne ka order aur Level system | Start |
 | 1 | `01_Time_and_Space_Complexity.ipynb` | **Zero to Top** Time & Space Complexity + **Visualizations** (`matplotlib`) | Level 0–2 |
 | 2 | `02_Sorting_Algorithms_Zero_to_Master.ipynb` | **All 8 Sorting Algos** (Simple → Master): Pseudocode, Code, Complexity + **Visualizations** | Level 1–3 |
-| 3 | `06_interview_approach.md` | Step-by-step interview method + interviewer ke saamne bolne wali lines | Level 3 |
+| 3 | `03_How_to_Build_Algorithm_Brute_to_Optimal.ipynb` | **Question dekh kar Algo kaise banayein** (Brute → Better → Optimal + **Visualizations**) | Level 2–3 |
+| 4 | `06_interview_approach.md` | Step-by-step interview method + interviewer ke saamne bolne wali lines | Level 3 |
 | 3 | `07_practice.md` | Easy se Hard practice questions (pehle khud try karo!) | Level 3 |
 | 4 | `08_solutions.md` | Hints pehle, phir commented Python solutions + complexity "kyun" | Reference |
 | 5 | `09_mock_interview.md` | Real mock interview rounds aur scoring checklist | Level 4 |
