@@ -1,11 +1,44 @@
-# Binary Search
+# 08 — Binary Search (`O(log n)` Search & Search on Answer)
 
-## Concepts
-- Search in sorted array
-- Upper / Lower bound
-- Search on answer
+---
 
-## Problems Solved
-| File | Problem |
-|------|---------|
-| — | _Coming soon_ |
+## 1. Binary Search Kya Hai & Kaise Kaam Karta Hai?
+
+Sorted search space mein har step pe **beech (`mid`)** check karo aur **aadha hissa discard** kar do!  
+`10,00,000` elements mein bhi sirf **~20 steps** lagte hain (`log₂(10^6) ≈ 20`)!
+
+---
+
+## 2. Core Patterns & Templates
+
+### Pattern A: Classic Binary Search
+```python
+def binary_search(nums, target):
+    low, high = 0, len(nums) - 1
+    while low <= high:
+        mid = low + (high - low) // 2
+        if nums[mid] == target:
+            return mid
+        elif nums[mid] < target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+```
+
+### Pattern B: Binary Search on Answer (Medium/Hard Favorite!)
+- **Kaise Kaam Karta Hai:** Jab answer ek monotonic range `[min_ans, max_ans]` mein ho (*"minimum speed/capacity jisse kaam ho jaye"*), toh `mid` ko test karo `is_possible(mid)`:
+  - Agar `mid` pe kaam ho gaya, toh aur chhota answer dhoondho (`high = mid - 1`)!
+
+---
+
+## 3. Kahan Use Karein & Interview Benefit
+- **Trigger Words:** *"Sorted array"*, *"O(log n)"*, *"first/last occurrence"*, *"rotated sorted array"*, *"minimize the maximum"*, *"koko eating bananas"*.
+- **Interview Benefit:** `O(n)` linear scan ko **`O(log n)`** kar deta hai (`10^9` tak ke constraints mein bhi pass!).
+
+---
+
+## 4. Top Interview Questions (Easy → Hard)
+1. **Easy:** Binary Search, Search Insert Position, Sqrt(x).
+2. **Medium:** First & Last Position of Element, Search in Rotated Sorted Array, Find Peak Element, Koko Eating Bananas.
+3. **Hard:** Median of Two Sorted Arrays, Allocate Minimum Pages.

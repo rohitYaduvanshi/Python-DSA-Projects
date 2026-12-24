@@ -15,8 +15,7 @@ Har file ek-ek karke order mein padhni hai — aur har level pe **70%+ score** l
 | 3 | `03_How_to_Build_Algorithm_Brute_to_Optimal.ipynb` | **Question dekh kar Algo kaise banayein** (Brute → Better → Optimal + **Visualizations**) | Level 2–3 |
 | 4 | `04_Space_Complexity_Deep_Dive.ipynb` | **Space Complexity Deep Dive** (Input vs Auxiliary, Call Stack, List vs Generator + **Visualizations**) | Level 2 |
 | 5 | `05_Python_Interview_Questions_Zero_to_Expert.ipynb` | **Real Python Interview Questions (Zero → Expert)** with Live Code, Traps & Answers | Level 1–4 |
-| 6 | `06_All_DSA_Patterns_Master_Guide.ipynb` | **All 15 DSA Patterns Master Guide** (How it works, When to use, Templates + **Visualizations**) | Level 2–4 |
-| 7 | `06_interview_approach.md` | Step-by-step interview method + interviewer ke saamne bolne wali lines | Level 3 |
+| 6 | `06_interview_approach.md` | Step-by-step interview method + interviewer ke saamne bolne wali lines | Level 3 |
 | 3 | `07_practice.md` | Easy se Hard practice questions (pehle khud try karo!) | Level 3 |
 | 4 | `08_solutions.md` | Hints pehle, phir commented Python solutions + complexity "kyun" | Reference |
 | 5 | `09_mock_interview.md` | Real mock interview rounds aur scoring checklist | Level 4 |

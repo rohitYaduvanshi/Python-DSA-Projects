@@ -1,11 +1,28 @@
-# Greedy
+# 17 — Greedy Pattern (Local Best -> Global Best)
 
-## Concepts
-- Activity selection
-- Huffman coding
-- Fractional knapsack
+---
 
-## Problems Solved
-| File | Problem |
-|------|---------|
-| — | _Coming soon_ |
+## 1. Greedy Kya Hai & DP Se Kaise Alag Hai?
+
+- **Greedy:** Har step pe **abhi ka sabse best (local optimal)** faisla lo, bina peeche dekhe! Zyadatar problems mein pehle **Sort** karna padta hai (`O(n log n)`).
+- **Greedy vs DP:** Agar local best choice kabhi-kabhi galat final answer de (jaise Coin Change with `[1, 3, 4]` for target `6` → Greedy `4+1+1` = 3 coins, par DP `3+3` = 2 coins!), toh wahan **DP** lagti hai!
+
+---
+
+## 2. Core Template (`Jump Game` — `O(n)` Time, `O(1)` Space)
+
+```python
+def can_jump(nums):
+    max_reach = 0
+    for i, jump in enumerate(nums):
+        if i > max_reach:
+            return False  # Yahan tak pahunch hi nahi sakte
+        max_reach = max(max_reach, i + jump)
+    return True
+```
+
+---
+
+## 3. Kahan Use Karein & Top Interview Questions
+- **Trigger Words:** *"Minimum number of meetings/platforms"*, *"maximum profit/tasks"*, *"can reach end"*, *"fractional knapsack"*.
+- **Questions:** Assign Cookies, Jump Game I & II, Gas Station, Merge Intervals, Activity Selection / Non-overlapping Intervals.

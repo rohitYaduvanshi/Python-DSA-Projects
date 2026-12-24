@@ -1,11 +1,38 @@
-# Sorting
+# 09 — Sorting Algorithms & Interval Patterns
 
-## Concepts
-- Bubble, Selection, Insertion Sort
-- Merge Sort, Quick Sort
-- Counting / Radix Sort
+---
 
-## Problems Solved
-| File | Problem |
-|------|---------|
-| — | _Coming soon_ |
+## 1. Sorting Kya Hai & Python Mein Kaise Kaam Karta Hai?
+
+- Data ko ascending/descending order mein lagane se **hidden patterns** saamne aa jaate hain (duplicates saath aate hain, intervals order mein lagte hain, Two Pointers / Binary Search chal sakta hai!).
+- **Python Built-in (`sort()` / `sorted()`):** Python **Timsort** use karta hai (Merge Sort + Insertion Sort ka hybrid) → **`O(n log n)` worst case**, stable!
+
+---
+
+## 2. Core Patterns
+
+| Algorithm | Best | Average | Worst | Space | Kab Bolein Interview Mein? |
+|---|---|---|---|---|---|
+| Insertion Sort | `O(n)` | `O(n^2)` | `O(n^2)` | `O(1)` | Nearly sorted / tiny array |
+| Merge Sort | `O(n log n)` | `O(n log n)` | `O(n log n)` | `O(n)` | Guaranteed `O(n log n)` + Stable / Linked List |
+| Quick Sort | `O(n log n)` | `O(n log n)` | `O(n^2)` | `O(log n)` | Fast in-place average sort |
+| Heap Sort | `O(n log n)` | `O(n log n)` | `O(n log n)` | `O(1)` | Guaranteed `O(n log n)` + `O(1)` space |
+
+### Interval Merge Pattern (`O(n log n)`)
+```python
+def merge_intervals(intervals):
+    intervals.sort(key=lambda x: x[0])
+    merged = [intervals[0]]
+    for start, end in intervals[1:]:
+        if start <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], end)
+        else:
+            merged.append([start, end])
+    return merged
+```
+
+---
+
+## 3. Kahan Use Karein & Top Interview Questions
+- **Trigger Words:** *"Merge intervals"*, *"meeting rooms"*, *"Kth largest"*, *"sort colors"*.
+- **Questions:** Merge Intervals, Insert Interval, Non-overlapping Intervals, Sort Colors (Dutch Flag), Kth Largest Element.
