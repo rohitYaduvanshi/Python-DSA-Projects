@@ -52,3 +52,9 @@ def is_anagram(s, t):
 ## 5. Common Mistakes
 - Loop mein `s += ch` use karna (`O(n^2)`).
 - Case-sensitivity (`'A'` vs `'a'`) aur spaces/punctuation ignore karna bhool jana.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Immutability & Join:** *"In Python, strings are immutable, so concatenating inside a loop creates a new copy each time and becomes O(n²). Instead, I collect characters in a list and use `''.join()` at the end to keep it O(n)."*
+- **Choosing a Pattern:** *"To check anagrams or character frequencies, I'll use a hash map in O(n) time; for palindromes, I'll use two pointers from both ends for O(1) extra space."*

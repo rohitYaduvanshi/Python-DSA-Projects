@@ -42,3 +42,9 @@ def binary_search(nums, target):
 1. **Easy:** Binary Search, Search Insert Position, Sqrt(x).
 2. **Medium:** First & Last Position of Element, Search in Rotated Sorted Array, Find Peak Element, Koko Eating Bananas.
 3. **Hard:** Median of Two Sorted Arrays, Allocate Minimum Pages.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Classic Binary Search:** *"Because the search space is sorted, I can check the middle element and eliminate half of the remaining elements at each step, giving O(log n) time and O(1) space."*
+- **Binary Search on Answer:** *"The feasibility condition is monotonic—if a capacity `X` works, anything larger also works—so I can binary search over the answer range instead of brute-forcing every value."*

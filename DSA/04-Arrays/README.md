@@ -58,3 +58,10 @@ def max_subarray(nums):
 ## 5. Common Mistakes
 - `max_val = 0` se initialize karna (negative arrays `[-5, -2]` pe fail hota hai — `arr[0]` ya `float('-inf')` lo).
 - Loop ke andar `pop(0)` / `insert(0, x)` use karna (`O(n^2)` ban jata hai!).
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Array vs List vs Tuple:** *"In Python, a `list` is a dynamic array of object references that resizes automatically, giving O(1) index access and amortized O(1) appends, whereas a `tuple` is immutable, uses slightly less memory, and can be used as a dictionary key."*
+- **Choosing a Pattern:** *"Since we need a contiguous subarray result without extra space, I'll start with the brute force O(n²) approach and then optimize it to O(n) time and O(1) space using Kadane's algorithm / Sliding Window."*
+- **Trade-off Line:** *"I avoid `pop(0)` or `insert(0, x)` inside loops because shifting elements makes it O(n), which would degrade the overall solution to O(n²)."*

@@ -37,3 +37,9 @@ def reverse_list(head):
 1. **Easy:** Reverse Linked List, Middle of Linked List, Linked List Cycle, Merge Two Sorted Lists.
 2. **Medium:** Remove Nth Node From End, Add Two Numbers, Reorder List.
 3. **Hard:** Merge K Sorted Lists, Reverse Nodes in k-Group, LRU Cache (Doubly Linked List + HashMap!).
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Dummy Node:** *"I'll attach a dummy node before the head so edge cases like inserting or deleting at the head are handled uniformly without extra `if` checks."*
+- **Fast & Slow / Reverse:** *"To find the middle or detect a cycle in O(1) space, I'll move `slow` by one step and `fast` by two steps. For in-place reversal, I'll track `prev`, `curr`, and `next` pointers."*

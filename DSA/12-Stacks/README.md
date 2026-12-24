@@ -32,3 +32,9 @@ def next_greater_elements(nums):
 ## 3. Kahan Use Karein & Top Interview Questions
 - **Trigger Words:** *"Next greater/smaller"*, *"Daily temperatures"*, *"Valid brackets"*, *"Histogram"*, *"Undo"*.
 - **Questions:** Valid Parentheses, Min Stack, Daily Temperatures, Next Greater Element, Largest Rectangle in Histogram.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Brackets / Matching:** *"Since the most recently opened bracket must be closed first (LIFO), a stack is the natural fit, giving O(n) time and O(n) space."*
+- **Monotonic Stack:** *"Instead of scanning right with a nested loop in O(n²), I'll maintain a decreasing monotonic stack of indices; whenever a larger element arrives, it resolves all smaller elements waiting on the stack in O(n) total time."*

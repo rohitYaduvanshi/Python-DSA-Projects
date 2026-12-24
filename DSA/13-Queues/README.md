@@ -31,3 +31,9 @@ def bfs_template(start):
 ## 3. Kahan Use Karein & Top Interview Questions
 - **Trigger Words:** *"Level order"*, *"Shortest path (unweighted)"*, *"Sliding window maximum"*, *"Task scheduler"*, *"Stream"*.
 - **Questions:** Implement Queue using Stacks, Moving Average from Data Stream, Rotting Oranges (BFS), Sliding Window Maximum.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Why `deque`:** *"In Python, `list.pop(0)` takes O(n) because of element shifting, so I'll use `collections.deque` to get O(1) `append` and `popleft` operations."*
+- **BFS / Sliding Window:** *"For level-by-level processing or maintaining a sliding window maximum in O(n), a double-ended queue lets us efficiently pop from both ends."*

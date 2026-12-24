@@ -49,3 +49,9 @@ def move_zeroes(nums):
 1. **Easy:** Valid Palindrome, Move Zeroes, Remove Duplicates from Sorted Array, Reverse String.
 2. **Medium:** Two Sum II, 3Sum, Container With Most Water, Sort Colors (Dutch National Flag).
 3. **Hard:** Trapping Rain Water.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Why Two Pointers:** *"Since the input is sorted (or we're checking symmetry/in-place movement), I can place two pointers at both ends and move them inward based on the current sum, reducing O(n²) to O(n) time and O(1) extra space."*
+- **Fast & Slow:** *"To modify the array in-place while preserving order, I'll use a slow write pointer and a fast scan pointer in a single O(n) pass."*

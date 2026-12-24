@@ -34,3 +34,9 @@ def is_sorted(arr, idx=0):
 ## 3. Kahan Use Karein & Top Interview Questions
 - **Trigger Words:** *"Subsets"*, *"Subsequences"*, *"Tree traversal"*, *"Divide & Conquer"*, *"Nested JSON/Folders"*.
 - **Questions:** Power(x, n), Reverse Array/String, All Subsequences, Permutations, Merge Sort, Tower of Hanoi.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Recursive Structure:** *"I'll define a clear base case for the smallest input, assume the recursive call solves the smaller subproblem correctly, and combine it with the current step."*
+- **Space & Slicing:** *"Instead of slicing the array (`arr[1:]`), which creates O(n²) total copies, I'll pass the index `idx` so the extra memory is just O(n) for the call stack."*

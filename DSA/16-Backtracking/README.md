@@ -35,3 +35,9 @@ def subsets(nums):
 ## 3. Kahan Use Karein & Top Interview Questions
 - **Trigger Words:** *"Return all..."*, *"subsets"*, *"permutations"*, *"combinations"*, *"N-Queens"*, *"Sudoku"*, *"Word Search"*.
 - **Common Mistake:** `res.append(path)` likhna `res.append(path[:])` ki jagah (saari entries empty `[]` ho jayengi kyunki reference append hota hai!).
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Backtracking Flow:** *"Since we need to generate all valid combinations and `n` is small, I'll use backtracking: choose an option, recurse to explore further, and undo the choice (`pop`) before trying the next branch."*
+- **Copy Note:** *"When saving a valid path, I'll append a shallow copy (`path[:]`) rather than the list reference itself so later mutations don't overwrite earlier results."*

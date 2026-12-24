@@ -32,3 +32,9 @@ def rob(nums):
 1. **Easy:** Climbing Stairs, Min Cost Climbing Stairs, Fibonacci.
 2. **Medium:** House Robber, Coin Change, Longest Increasing Subsequence (LIS), Unique Paths, Partition Equal Subset Sum.
 3. **Hard:** Edit Distance, Longest Common Subsequence (LCS) / Knapsack variants.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Why DP:** *"A plain recursive solution recomputes the same subproblems repeatedly in O(2ⁿ) time. By caching results (top-down memoization) or building a bottom-up table, we solve each state once in O(n) time."*
+- **Space Optimization:** *"Since `dp[i]` only depends on the previous one or two states, I can replace the full `dp` array with two rolling variables to bring space down from O(n) to O(1)."*

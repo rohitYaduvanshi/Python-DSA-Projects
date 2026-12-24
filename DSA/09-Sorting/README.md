@@ -36,3 +36,9 @@ def merge_intervals(intervals):
 ## 3. Kahan Use Karein & Top Interview Questions
 - **Trigger Words:** *"Merge intervals"*, *"meeting rooms"*, *"Kth largest"*, *"sort colors"*.
 - **Questions:** Merge Intervals, Insert Interval, Non-overlapping Intervals, Sort Colors (Dutch Flag), Kth Largest Element.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Sorting Choice:** *"Python's built-in `sort()` uses Timsort, which is a stable O(n log n) hybrid of Merge Sort and Insertion Sort. If we need strict O(1) extra space with guaranteed O(n log n) time, Heap Sort is the right choice."*
+- **Intervals:** *"If I sort the intervals by start time first, any overlapping intervals become adjacent, allowing me to merge them in a single O(n) pass."*

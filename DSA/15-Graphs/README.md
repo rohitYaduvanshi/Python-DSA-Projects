@@ -37,3 +37,9 @@ def bfs_shortest_dist(graph, start):
 1. **Easy:** Find if Path Exists, Flood Fill.
 2. **Medium:** Number of Islands, Clone Graph, Course Schedule (Cycle/Topo Sort), Rotting Oranges.
 3. **Hard:** Word Ladder, Network Delay Time (Dijkstra).
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **BFS vs DFS:** *"Since the graph is unweighted and we want the shortest path (or minimum steps), I'll use BFS with a queue and a `visited` set in O(V + E) time. For exploring connected components or cycles, I'll use DFS."*
+- **Topological Sort:** *"Because this is a dependency ordering problem on a DAG, I'll track in-degrees and use Kahn's BFS algorithm in O(V + E) time."*

@@ -26,3 +26,9 @@ def can_jump(nums):
 ## 3. Kahan Use Karein & Top Interview Questions
 - **Trigger Words:** *"Minimum number of meetings/platforms"*, *"maximum profit/tasks"*, *"can reach end"*, *"fractional knapsack"*.
 - **Questions:** Assign Cookies, Jump Game I & II, Gas Station, Merge Intervals, Activity Selection / Non-overlapping Intervals.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Greedy Justification:** *"At each step, making the locally optimal choice—after sorting if needed—leads directly to the global optimum without revisiting earlier decisions, giving us O(n) or O(n log n) time and O(1) space."*
+- **Greedy vs DP:** *"Unlike DP, we don't need to explore all subproblems here because we can prove no earlier choice needs to be undone."*

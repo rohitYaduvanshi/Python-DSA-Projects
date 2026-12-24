@@ -49,3 +49,9 @@ def two_sum(nums, target):
 1. **Easy:** Two Sum, Contains Duplicate, Valid Anagram, Intersection of Two Arrays.
 2. **Medium:** Group Anagrams, Top K Frequent Elements, Subarray Sum Equals K, Longest Consecutive Sequence.
 3. **Hard:** Longest Substring with At Most K Distinct Characters.
+
+---
+
+## 🎤 How To Explain in an Interview (Speakable English Lines)
+- **Set/Dict vs List:** *"Checking membership in a list takes O(n) linear scan, so I'll trade O(n) extra space for a hash set or dictionary, which gives O(1) average lookup and brings the total time down to O(n)."*
+- **Two Sum Explanation:** *"As I iterate, I compute `need = target - num` and check if it's already in my hash map before inserting the current element so an element never pairs with itself."*
