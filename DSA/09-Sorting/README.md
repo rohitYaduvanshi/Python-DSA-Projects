@@ -42,3 +42,15 @@ def merge_intervals(intervals):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Sorting Choice:** *"Python's built-in `sort()` uses Timsort, which is a stable O(n log n) hybrid of Merge Sort and Insertion Sort. If we need strict O(1) extra space with guaranteed O(n log n) time, Heap Sort is the right choice."*
 - **Intervals:** *"If I sort the intervals by start time first, any overlapping intervals become adjacent, allowing me to merge them in a single O(n) pass."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 88** | Merge Sorted Array | Easy | TCS, Infosys, Wipro | Meta, Microsoft, Amazon | LeetCode / GFG |
+| **LC 56** | Merge Intervals | Medium | Infosys, Accenture | Google, Amazon, Microsoft | LeetCode / NeetCode 150 |
+| **LC 57** | Insert Interval | Medium | — | Google, Meta, LinkedIn | LeetCode / NeetCode 150 |
+| **LC 435** | Non-overlapping Intervals | Medium | Infosys PP | Amazon, Google | LeetCode / NeetCode 150 |
+| **LC 215** | Kth Largest Element in an Array | Medium | TCS Digital, Infosys | Amazon, Meta, Microsoft | LeetCode / GFG |

@@ -43,3 +43,16 @@ def reverse_list(head):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Dummy Node:** *"I'll attach a dummy node before the head so edge cases like inserting or deleting at the head are handled uniformly without extra `if` checks."*
 - **Fast & Slow / Reverse:** *"To find the middle or detect a cycle in O(1) space, I'll move `slow` by one step and `fast` by two steps. For in-place reversal, I'll track `prev`, `curr`, and `next` pointers."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 206** | Reverse Linked List | Easy | TCS, Infosys, Wipro, Accenture | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |
+| **LC 876** | Middle of the Linked List | Easy | TCS NQT, Cognizant | Amazon, Microsoft | LeetCode / GFG |
+| **LC 141** | Linked List Cycle | Easy | TCS, Infosys, Wipro | Amazon, Microsoft, Apple | LeetCode / NeetCode 150 |
+| **LC 21** | Merge Two Sorted Lists | Easy | TCS, Infosys, Accenture | Amazon, Google, Meta | LeetCode / NeetCode 150 |
+| **LC 19** | Remove Nth Node From End of List | Medium | TCS Digital, Infosys | Amazon, Meta, Google | LeetCode / NeetCode 150 |
+| **LC 146** | LRU Cache | Medium | — | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |

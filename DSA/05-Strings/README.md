@@ -58,3 +58,18 @@ def is_anagram(s, t):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Immutability & Join:** *"In Python, strings are immutable, so concatenating inside a loop creates a new copy each time and becomes O(n²). Instead, I collect characters in a list and use `''.join()` at the end to keep it O(n)."*
 - **Choosing a Pattern:** *"To check anagrams or character frequencies, I'll use a hash map in O(n) time; for palindromes, I'll use two pointers from both ends for O(1) extra space."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 242** | Valid Anagram | Easy | TCS NQT, Wipro, Accenture | Amazon, Google, Uber | LeetCode / GFG |
+| **LC 14** | Longest Common Prefix | Easy | TCS, Infosys, Cognizant | Amazon, Google, Adobe | LeetCode / GFG |
+| **LC 13** | Roman to Integer | Easy | TCS NQT, Accenture, Wipro | Amazon, Microsoft | LeetCode / GFG |
+| **LC 387** | First Unique Character in a String | Easy | Infosys, Cognizant, Capgemini | Amazon, Goldman Sachs | LeetCode / GFG |
+| **LC 151** | Reverse Words in a String | Medium | TCS, Infosys, Wipro | Microsoft, Amazon | LeetCode / GFG |
+| **LC 3** | Longest Substring Without Repeating Characters | Medium | TCS Digital, Infosys PP | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |
+| **LC 49** | Group Anagrams | Medium | TCS Prime, Infosys | Amazon, Google, Meta | LeetCode / NeetCode 150 |
+| **LC 5** | Longest Palindromic Substring | Medium | Infosys PP | Amazon, Microsoft, Adobe | LeetCode / GFG |

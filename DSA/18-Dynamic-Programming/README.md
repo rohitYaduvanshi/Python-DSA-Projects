@@ -38,3 +38,16 @@ def rob(nums):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Why DP:** *"A plain recursive solution recomputes the same subproblems repeatedly in O(2ⁿ) time. By caching results (top-down memoization) or building a bottom-up table, we solve each state once in O(n) time."*
 - **Space Optimization:** *"Since `dp[i]` only depends on the previous one or two states, I can replace the full `dp` array with two rolling variables to bring space down from O(n) to O(1)."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 70** | Climbing Stairs | Easy | TCS NQT, Infosys, Wipro, Accenture | Amazon, Google, Adobe | LeetCode / GFG |
+| **LC 198** | House Robber | Medium | TCS Digital, Infosys PP | Amazon, Google, Airbnb | LeetCode / NeetCode 150 |
+| **LC 322** | Coin Change | Medium | TCS Prime, Infosys PP | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |
+| **LC 300** | Longest Increasing Subsequence | Medium | Infosys PP | Amazon, Microsoft, Google | LeetCode / NeetCode 150 |
+| **LC 1143** | Longest Common Subsequence | Medium | TCS Prime | Amazon, Google | LeetCode / NeetCode 150 |
+| **LC 72** | Edit Distance | Medium | — | Google, Amazon, Microsoft | LeetCode / NeetCode 150 |

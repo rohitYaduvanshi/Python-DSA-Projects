@@ -48,3 +48,18 @@ def binary_search(nums, target):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Classic Binary Search:** *"Because the search space is sorted, I can check the middle element and eliminate half of the remaining elements at each step, giving O(log n) time and O(1) space."*
 - **Binary Search on Answer:** *"The feasibility condition is monotonic—if a capacity `X` works, anything larger also works—so I can binary search over the answer range instead of brute-forcing every value."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 704** | Binary Search | Easy | TCS, Infosys, Wipro | Amazon, Microsoft | LeetCode / NeetCode 150 |
+| **LC 35** | Search Insert Position | Easy | TCS NQT, Accenture | Amazon, Google | LeetCode / GFG |
+| **LC 69** | Sqrt(x) | Easy | Wipro, Cognizant | Microsoft, Apple | LeetCode / GFG |
+| **LC 34** | Find First and Last Position of Element | Medium | TCS Digital, Infosys | Amazon, Meta, Google | LeetCode / GFG |
+| **LC 33** | Search in Rotated Sorted Array | Medium | TCS Prime, Infosys PP | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |
+| **LC 153** | Find Minimum in Rotated Sorted Array | Medium | Infosys PP | Amazon, Microsoft | LeetCode / NeetCode 150 |
+| **LC 875** | Koko Eating Bananas | Medium | — | Google, Amazon, Airbnb | LeetCode / NeetCode 150 |
+| **LC 4** | Median of Two Sorted Arrays | Hard | — | Google, Amazon, Microsoft | LeetCode / NeetCode 150 |

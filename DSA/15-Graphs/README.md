@@ -43,3 +43,16 @@ def bfs_shortest_dist(graph, start):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **BFS vs DFS:** *"Since the graph is unweighted and we want the shortest path (or minimum steps), I'll use BFS with a queue and a `visited` set in O(V + E) time. For exploring connected components or cycles, I'll use DFS."*
 - **Topological Sort:** *"Because this is a dependency ordering problem on a DAG, I'll track in-degrees and use Kahn's BFS algorithm in O(V + E) time."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 733** | Flood Fill | Easy | TCS, Infosys | Amazon, Microsoft | LeetCode / GFG |
+| **LC 200** | Number of Islands | Medium | TCS Prime, Infosys PP | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |
+| **LC 133** | Clone Graph | Medium | — | Meta, Google, Amazon | LeetCode / NeetCode 150 |
+| **LC 207** | Course Schedule (Topo Sort / Cycle) | Medium | Infosys PP | Amazon, Google, Uber | LeetCode / NeetCode 150 |
+| **LC 743** | Network Delay Time (Dijkstra) | Medium | — | Google, Amazon | LeetCode / NeetCode 150 |
+| **LC 127** | Word Ladder | Hard | — | Amazon, Google, Meta | LeetCode / NeetCode 150 |

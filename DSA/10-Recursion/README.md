@@ -40,3 +40,17 @@ def is_sorted(arr, idx=0):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Recursive Structure:** *"I'll define a clear base case for the smallest input, assume the recursive call solves the smaller subproblem correctly, and combine it with the current step."*
 - **Space & Slicing:** *"Instead of slicing the array (`arr[1:]`), which creates O(n²) total copies, I'll pass the index `idx` so the extra memory is just O(n) for the call stack."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 509** | Fibonacci Number | Easy | TCS NQT, Wipro, Accenture | Amazon, Microsoft | LeetCode / GFG |
+| **LC 50** | Pow(x, n) | Medium | TCS Digital, Infosys | Meta, Google, Amazon | LeetCode / GFG |
+| **LC 78** | Subsets | Medium | TCS Prime, Infosys PP | Amazon, Meta, Google | LeetCode / NeetCode 150 |
+| **LC 46** | Permutations | Medium | Infosys PP | Amazon, Microsoft, Google | LeetCode / NeetCode 150 |
+| **LC 22** | Generate Parentheses | Medium | TCS Digital, Infosys | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |
+| **LC 17** | Letter Combinations of a Phone Number | Medium | Infosys, Accenture | Amazon, Google, Uber | LeetCode / GFG |
+| **LC 79** | Word Search | Medium | — | Amazon, Microsoft, Bloomberg | LeetCode / NeetCode 150 |

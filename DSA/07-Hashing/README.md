@@ -55,3 +55,17 @@ def two_sum(nums, target):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Set/Dict vs List:** *"Checking membership in a list takes O(n) linear scan, so I'll trade O(n) extra space for a hash set or dictionary, which gives O(1) average lookup and brings the total time down to O(n)."*
 - **Two Sum Explanation:** *"As I iterate, I compute `need = target - num` and check if it's already in my hash map before inserting the current element so an element never pairs with itself."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 1** | Two Sum | Easy | TCS, Infosys, Wipro, Accenture | Amazon, Google, Microsoft | LeetCode / GFG |
+| **LC 217** | Contains Duplicate | Easy | TCS NQT, Cognizant | Amazon, Apple, Microsoft | LeetCode / NeetCode 150 |
+| **LC 350** | Intersection of Two Arrays II | Easy | Infosys, Wipro, Accenture | Meta, Amazon | LeetCode / GFG |
+| **LC 49** | Group Anagrams | Medium | TCS Digital, Infosys | Amazon, Google, Meta | LeetCode / NeetCode 150 |
+| **LC 347** | Top K Frequent Elements | Medium | TCS Prime, Infosys PP | Amazon, Google, Uber | LeetCode / NeetCode 150 |
+| **LC 560** | Subarray Sum Equals K | Medium | TCS Digital, Infosys PP | Meta, Amazon, Google | LeetCode / GFG |
+| **LC 128** | Longest Consecutive Sequence | Medium | Infosys PP | Google, Amazon, Microsoft | LeetCode / NeetCode 150 |

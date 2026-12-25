@@ -65,3 +65,18 @@ def max_subarray(nums):
 - **Array vs List vs Tuple:** *"In Python, a `list` is a dynamic array of object references that resizes automatically, giving O(1) index access and amortized O(1) appends, whereas a `tuple` is immutable, uses slightly less memory, and can be used as a dictionary key."*
 - **Choosing a Pattern:** *"Since we need a contiguous subarray result without extra space, I'll start with the brute force O(n²) approach and then optimize it to O(n) time and O(1) space using Kadane's algorithm / Sliding Window."*
 - **Trade-off Line:** *"I avoid `pop(0)` or `insert(0, x)` inside loops because shifting elements makes it O(n), which would degrade the overall solution to O(n²)."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 121** | Best Time to Buy and Sell Stock | Easy | TCS, Infosys, Wipro, Accenture | Amazon, Google, Microsoft | LeetCode / GFG |
+| **LC 169** | Majority Element | Easy | TCS NQT, Cognizant, Capgemini | Amazon, Microsoft, Adobe | LeetCode / GFG |
+| **LC 283** | Move Zeroes | Easy | Infosys, Wipro, Accenture | Facebook/Meta, Microsoft | LeetCode / GFG |
+| **LC 189** | Rotate Array | Medium | TCS Digital, Infosys, Cognizant | Amazon, Microsoft | LeetCode / GFG |
+| **LC 53** | Maximum Subarray (Kadane's) | Medium | TCS Prime, Infosys PP, Wipro | Amazon, Google, Microsoft | LeetCode / GFG |
+| **LC 238** | Product of Array Except Self | Medium | TCS Digital, Infosys | Amazon, Flipkart, Uber | LeetCode / NeetCode 150 |
+| **LC 56** | Merge Intervals | Medium | Infosys, Accenture | Google, Amazon, Microsoft | LeetCode / NeetCode 150 |
+| **LC 42** | Trapping Rain Water | Hard | TCS Prime (rare) | Amazon, Google, Goldman Sachs | LeetCode / GFG |

@@ -55,3 +55,17 @@ def move_zeroes(nums):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Why Two Pointers:** *"Since the input is sorted (or we're checking symmetry/in-place movement), I can place two pointers at both ends and move them inward based on the current sum, reducing O(n²) to O(n) time and O(1) extra space."*
 - **Fast & Slow:** *"To modify the array in-place while preserving order, I'll use a slow write pointer and a fast scan pointer in a single O(n) pass."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 125** | Valid Palindrome | Easy | TCS NQT, Wipro, Accenture | Meta, Microsoft, Amazon | LeetCode / NeetCode 150 |
+| **LC 26** | Remove Duplicates from Sorted Array | Easy | TCS, Infosys, Cognizant | Microsoft, Google | LeetCode / GFG |
+| **LC 344** | Reverse String | Easy | Wipro, Accenture, Capgemini | Amazon, Adobe | LeetCode / GFG |
+| **LC 167** | Two Sum II (Input Array Is Sorted) | Medium | Infosys, TCS Digital | Amazon, Microsoft | LeetCode / NeetCode 150 |
+| **LC 15** | 3Sum | Medium | TCS Prime, Infosys PP | Amazon, Google, Meta | LeetCode / NeetCode 150 |
+| **LC 11** | Container With Most Water | Medium | Infosys PP | Amazon, Google, Flipkart | LeetCode / NeetCode 150 |
+| **LC 75** | Sort Colors (Dutch National Flag) | Medium | TCS Digital, Wipro | Microsoft, Amazon, Adobe | LeetCode / GFG |

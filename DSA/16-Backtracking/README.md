@@ -41,3 +41,15 @@ def subsets(nums):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Backtracking Flow:** *"Since we need to generate all valid combinations and `n` is small, I'll use backtracking: choose an option, recurse to explore further, and undo the choice (`pop`) before trying the next branch."*
 - **Copy Note:** *"When saving a valid path, I'll append a shallow copy (`path[:]`) rather than the list reference itself so later mutations don't overwrite earlier results."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 78** | Subsets | Medium | TCS Prime, Infosys PP | Amazon, Meta, Google | LeetCode / NeetCode 150 |
+| **LC 39** | Combination Sum | Medium | Infosys PP | Amazon, Airbnb, Microsoft | LeetCode / NeetCode 150 |
+| **LC 46** | Permutations | Medium | Infosys, TCS Digital | Amazon, Microsoft, Google | LeetCode / NeetCode 150 |
+| **LC 79** | Word Search | Medium | — | Amazon, Microsoft, Bloomberg | LeetCode / NeetCode 150 |
+| **LC 51** | N-Queens | Hard | — | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |

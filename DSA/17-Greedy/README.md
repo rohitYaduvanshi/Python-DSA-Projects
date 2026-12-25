@@ -32,3 +32,14 @@ def can_jump(nums):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Greedy Justification:** *"At each step, making the locally optimal choice—after sorting if needed—leads directly to the global optimum without revisiting earlier decisions, giving us O(n) or O(n log n) time and O(1) space."*
 - **Greedy vs DP:** *"Unlike DP, we don't need to explore all subproblems here because we can prove no earlier choice needs to be undone."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 455** | Assign Cookies | Easy | TCS, Wipro | Amazon | LeetCode / GFG |
+| **LC 55** | Jump Game | Medium | TCS Digital, Infosys PP | Amazon, Microsoft, Google | LeetCode / NeetCode 150 |
+| **LC 45** | Jump Game II | Medium | Infosys PP | Amazon, Google | LeetCode / NeetCode 150 |
+| **LC 134** | Gas Station | Medium | — | Amazon, Google, Microsoft | LeetCode / NeetCode 150 |

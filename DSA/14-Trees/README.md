@@ -52,3 +52,16 @@ def level_order(root):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **DFS vs BFS:** *"I'll use recursive DFS when the answer at a node depends on its left and right subtrees—like height or diameter—and BFS with a queue when I need level-by-level order. Both run in O(n) time."*
 - **BST Property:** *"Because a Binary Search Tree satisfies `left < root < right`, an inorder traversal gives sorted elements, and search runs in O(h) where `h` is the tree height."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 104** | Maximum Depth of Binary Tree | Easy | TCS, Infosys, Wipro | Amazon, Google, LinkedIn | LeetCode / NeetCode 150 |
+| **LC 226** | Invert Binary Tree | Easy | Infosys, Accenture | Google, Amazon | LeetCode / NeetCode 150 |
+| **LC 543** | Diameter of Binary Tree | Easy | TCS Digital, Infosys | Amazon, Meta, Google | LeetCode / NeetCode 150 |
+| **LC 102** | Binary Tree Level Order Traversal | Medium | TCS Prime, Infosys PP | Amazon, Microsoft, Meta | LeetCode / NeetCode 150 |
+| **LC 98** | Validate Binary Search Tree | Medium | Infosys PP | Amazon, Microsoft, Bloomberg | LeetCode / NeetCode 150 |
+| **LC 236** | Lowest Common Ancestor of a Binary Tree | Medium | — | Amazon, Meta, Google | LeetCode / GFG |

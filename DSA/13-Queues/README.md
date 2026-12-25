@@ -37,3 +37,14 @@ def bfs_template(start):
 ## 🎤 How To Explain in an Interview (Speakable English Lines)
 - **Why `deque`:** *"In Python, `list.pop(0)` takes O(n) because of element shifting, so I'll use `collections.deque` to get O(1) `append` and `popleft` operations."*
 - **BFS / Sliding Window:** *"For level-by-level processing or maintaining a sliding window maximum in O(n), a double-ended queue lets us efficiently pop from both ends."*
+
+---
+
+## 🏢 Company-Wise Practice Sheet (Service + Product Companies)
+
+| LC # | Question Name | Difficulty | Service Companies | Product Companies | Where to Practice |
+|---|---|---|---|---|---|
+| **LC 232** | Implement Queue using Stacks | Easy | TCS, Infosys, Wipro | Amazon, Microsoft | LeetCode / GFG |
+| **LC 933** | Number of Recent Calls | Easy | Cognizant | Google, Bloomberg | LeetCode |
+| **LC 994** | Rotting Oranges (BFS) | Medium | TCS Prime, Infosys PP | Amazon, Microsoft, Flipkart | LeetCode / NeetCode 150 |
+| **LC 239** | Sliding Window Maximum (Deque) | Hard | — | Amazon, Google, Uber | LeetCode / NeetCode 150 |
